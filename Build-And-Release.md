@@ -64,7 +64,9 @@ dotnet nuget push SysML2.NET.REST.MAJOR.MINOR.PATCH.nupkg -s https://api.nuget.o
 
 #### Web Application
 
+```
 DOCKER_BUILDKIT=1 docker build -f SysML2.NET.Viewer/Dockerfile -t rheagroup/sysml2.net.viewer:latest -t rheagroup/sysml2.net.viewer:x.y.z .
 
 docker push rheagroup/sysml2.net.viewer:latest
 docker push rheagroup/sysml2.net.viewer:x.y.z
+```
