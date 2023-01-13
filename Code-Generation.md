@@ -6,12 +6,12 @@ The code-generators are executed from the Unit test project called `SysML2.NET.C
 
 The following Value Type Feature can be found in the ECore model:
 
-  - Boolean [1..1] : translates to C# bool
+  - Boolean [1..1] : translates to C# bool 
   - Integer [1..1] : translates to C# int
   - Real [1..1]    : translates to C# double
   - String [1..1]  : translates to C# string
   - String [0..1]  : translates to C# string? (nullable)
-  - String [0..*]  : translates to C# List<string> (nullable)
+  - String [0..*]  : translates to C# List<string>
   - Enum [0..1]    : translates to C# Enum? (nullable)
   - Enum [1..1]    : translates to C# Enum
 
