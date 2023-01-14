@@ -32,7 +32,7 @@ These variations are covered by the following classes:
   - Connector
   - Element
   - Feature
-  - Import
+  - Import (abstract) / NamespaceImport (concrete)
   - ItemFlow
   - LiteralInteger
   - LiteralRational
