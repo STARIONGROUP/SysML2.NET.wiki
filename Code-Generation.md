@@ -25,15 +25,13 @@ The following Reference Type Feature multiplicities can be found in the ECore mo
   - [1..*] : POCO translates to `List<reference>` of specified type | DTO translates to a `List<Guid>`
 
 These variations are covered by the following classes:
-  - AcceptActionUsage
-  - ActionDefinition
   - AnnotatingElement
+  - Annotation
   - Comment
   - Connector
+  - Dependency
   - Element
   - Feature
   - Import (abstract) / NamespaceImport (concrete)
-  - ItemFlow
   - LiteralInteger
   - LiteralRational
-  - MultiplicityRange
