@@ -59,6 +59,7 @@ In case you want to push the new nugets to https://nuget.org use the following c
 ```
 dotnet nuget push SysML2.NET.MAJOR.MINOR.PATCH.nupkg -s https://api.nuget.org/v3/index.json -k "your-api-key"
 dotnet nuget push SysML2.NET.Serializer.Json.MAJOR.MINOR.PATCH.nupkg -s https://api.nuget.org/v3/index.json -k "your-api-key"
+dotnet nuget push SysML2.NET.Serializer.Dictionary.MAJOR.MINOR.PATCH.nupkg -s https://api.nuget.org/v3/index.json -k
 dotnet nuget push SysML2.NET.REST.MAJOR.MINOR.PATCH.nupkg -s https://api.nuget.org/v3/index.json -k "your-api-key"
 ```
 
