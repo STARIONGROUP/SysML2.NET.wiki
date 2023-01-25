@@ -71,3 +71,13 @@ DOCKER_BUILDKIT=1 docker build -f SysML2.NET.Viewer/Dockerfile -t rheagroup/sysm
 docker push rheagroup/sysml2.net.viewer:latest
 docker push rheagroup/sysml2.net.viewer:x.y.z
 ```
+
+#### HTML docs
+
+```
+docker build -f HtmlDocs/Dockerfile -t rheagroup/sysml2.net.docs:latest -t rheagroup/sysml2.net.docs:x.y.z .
+docker run -p 8080:80 --name sysml2.net.docs rheagroup/sysml2.net.docs:latest
+
+docker push rheagroup/sysml2.net.docs:latest
+docker push rheagroup/sysml2.net.docs:x.y.z
+```
