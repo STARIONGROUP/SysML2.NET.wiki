@@ -4,7 +4,19 @@ The SysML2.NET solution contains a number of projects, including unit tests proj
 
 ## SysML2.NET
 
-Provides the DTO and POCO classes that are generated and hand-coded based on the SysML2 Ecore meta-model.
+Provides the DTO and POCO classes that are generated and hand-coded. The generated Enums, DTOs and POCOs are generated from the SysML2 Ecore metamodel.
+
+> MORE COMING SOON
+
+## SysML2.NET.Serializer.Json
+
+> MORE COMING SOON
+
+## SysML2.NET.Serializer.Dictionary
+
+> MORE COMING SOON
+
+## SysML2.NET.Viewer
 
 > MORE COMING SOON
 
@@ -12,10 +24,6 @@ Provides the DTO and POCO classes that are generated and hand-coded based on the
 
 Provides convention-based HandleBars.NET code generators that use the SysML2 Ecore meta-model for code-generation
 
-> MORE COMING SOON
-
-## SysML2.NET.CodeGenerator.Tests
-
-Suite of tests to verify the code-generators and to perform code-generation
+> NOTE the SysML2.NET.CodeGenerator.Tests project contains unit tests for the SysML2.NET.CodeGenerator project.
 
 > MORE COMING SOON

@@ -1,6 +1,6 @@
 ## Development Environment
 
-SysML2.NET is developed using Visual Studio 2022.
+The SysML2.NET project is developed using Visual Studio 2022.
 
 The following tools are used by the RHEA development team:
 
@@ -17,7 +17,7 @@ The SysML2.NET solution contains two *build* configurations:
 
 ## Release
 
-A manual build can be created as well, follow the steps to create pre-release nugets that are not optimized using the **Debug** configuration or a release nugets using the **Release** configuration:
+Follow these steps to create pre-release nugets using the **Debug** configuration or a release nugets using the **Release** configuration:
 
   1. Run all unit tests and verify that they pass
   1. Make sure the version numbers of the projects are incremented when things have changed; the project makes use of [SEMVER](https://semver.org/).
@@ -40,6 +40,7 @@ In case you want to push the new nugets to https://nuget.org use the following c
 ```
 dotnet push SysML2.NET.MAJOR.MINOR.PATCH-rcxy.nupkg -Source https://api.nuget.org/v3/index.json -ApiKey "your-api-key"
 dotnet push SysML2.NET.Serializer.Json.MAJOR.MINOR.PATCH-rcxy.nupkg -Source https://api.nuget.org/v3/index.json -ApiKey "your-api-key"
+dotnet push SysML2.NET.Serializer.Dictionary.MAJOR.MINOR.PATCH-rcxy.nupkg -Source https://api.nuget.org/v3/index.json -ApiKey "your-api-key"
 dotnet push SysML2.NET.REST.MAJOR.MINOR.PATCH-rcxy.nupkg -Source https://api.nuget.org/v3/index.json -ApiKey "your-api-key"
 ```
 

@@ -30,8 +30,9 @@ These variations are covered by the following classes:
   - Comment
   - Connector
   - Dependency
-  - Element
   - Feature
   - Import (abstract) / NamespaceImport (concrete)
   - LiteralInteger
   - LiteralRational
+
+> NOTE: The [ModelInspector](https://github.com/RHEAGROUP/SysML2.NET/blob/development/SysML2.NET.CodeGenerator/Inspector/ModelInspector.cs) class is used to perform the beforementioned analysis of pattern variation.
