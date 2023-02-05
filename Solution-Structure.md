@@ -32,6 +32,8 @@ For More details please navigate to [[SysML2.NET.Serializer.Dictionary]]
 
 A .NET implementation of the [OMG SysML v2 REST/HTTP PSM](https://github.com/Systems-Modeling/SysML-v2-API-Services)
 
+For More details please navigate to [[SysML2.NET.REST]]
+
 > NOTE the SysML2.NET.REST.Tests project contains the [Nunit](https://nunit.org/) test suite for the SysML2.NET.REST project.
 
 ## SysML2.NET.Viewer
