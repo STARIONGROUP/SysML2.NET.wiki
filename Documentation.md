@@ -1,14 +1,20 @@
 ## SySML2.NET
 1. [[Home]]
 1. [[Documentation]] Overview
-1. [[Quick Start]]
 1. [[Roadmap]]
 
 ## Soultion Structure
 1. [[Solution Structure|Solution-Structure]]
+1. [[SysML2.NET]]
+1. [[SysML2.NET.Serializer.Json]]
+1. [[SysML2.NET.Serializer.Dictionary]]
+1. [[SysML2.NET.Serializer.Viewer]]
+1. [[SysML2.NET.CodeGenerator]]
 
 ## Code Generation
 1. [[Code Generation|Code-Generation]]
+1. [[Code Generator Structure|Code-Generator-Structure]]
+1. [[Template Structure|Code-Generator-Template-Structure]]
 
 ## Developer Environment
 1. [[Developers Experience|Developers-Experience]]
