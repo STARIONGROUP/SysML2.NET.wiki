@@ -1,5 +1,7 @@
 The `SysML2.NET.Serializer.Dictionary` is used to read and write DTOs from the `SysML2.NET` from and to a `Dictionary<String, Object>`. The DTOs from the `SysML2.NET.Core.DTO` namespace is written and read by the and `IWriter` and `IReader`. For each of the DTOs a static reader and writer is code-generated. 
 
+## DictionaryKind
+
 The `DictionaryKind` enum is used to specify how the Dictionary is to be read or written from and to a `Dictionary<String, Object>`. When the `DictionaryKind` is set to `DictionaryKind.Complex` then the values that are read from the `Dictionary<String, Object>` are read as is. When the `DictionaryKind` is set to `DictionaryKind.Simplified` then the following applies, the values that are of the following types are read as is:
   - Number, an abstract type, which has the subtypes Integer and Float
   - String
