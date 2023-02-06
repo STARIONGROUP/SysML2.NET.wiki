@@ -36,3 +36,17 @@ These variations are covered by the following classes:
   - LiteralRational
 
 > NOTE: The [ModelInspector](https://github.com/RHEAGROUP/SysML2.NET/blob/development/SysML2.NET.CodeGenerator/Inspector/ModelInspector.cs) class is used to perform the beforementioned analysis of pattern variation.
+
+# Code Generators
+
+The following code-generators are present:
+  - [HtmlDocsGenerator](https://github.com/RHEAGROUP/SysML2.NET/blob/development/SysML2.NET.CodeGenerator/Generators/HandleBarsGenerators/HandleBarsGenerator.cs): generates HTML documentation
+  - [EnumGenerator](https://github.com/RHEAGROUP/SysML2.NET/blob/development/SysML2.NET.CodeGenerator/Generators/HandleBarsGenerators/EnumGenerator.cs): generates enum C# files
+  - [DtoGenerator](https://github.com/RHEAGROUP/SysML2.NET/blob/development/SysML2.NET.CodeGenerator/Generators/HandleBarsGenerators/DtoGenerator.cs): generates partial DTO C# class files
+  - [PocoGenerator](https://github.com/RHEAGROUP/SysML2.NET/blob/development/SysML2.NET.CodeGenerator/Generators/HandleBarsGenerators/PocoGenerator.cs): generates partial POCO C# class files
+  - [DtoDeSerializerGenerator](https://github.com/RHEAGROUP/SysML2.NET/blob/development/SysML2.NET.CodeGenerator/Generators/HandleBarsGenerators/DtoDeSerializerGenerator.cs): generates JSON deserializer C# class files
+  - [DtoSerializerGenerator](https://github.com/RHEAGROUP/SysML2.NET/blob/development/SysML2.NET.CodeGenerator/Generators/HandleBarsGenerators/DtoSerializerGenerator.cs): generates JSON serializer C# class files
+  - [DtoDictionaryReaderGenerator](https://github.com/RHEAGROUP/SysML2.NET/blob/development/SysML2.NET.CodeGenerator/Generators/HandleBarsGenerators/DtoDictionaryReaderGenerator.cs): generates Dictionary<string, Object> Reader C# class files 
+  - [DtoDictionaryWriterGenerator](https://github.com/RHEAGROUP/SysML2.NET/blob/development/SysML2.NET.CodeGenerator/Generators/HandleBarsGenerators/DtoDictionaryWriterGenerator.cs): generates Dictionary<string, Object> Writer C# class files
+
+  > NOTE: the structure of a code-generator is described [[here|Code-Generator-Structure]].
