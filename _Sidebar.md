@@ -8,7 +8,7 @@
 1. [[SysML2.NET]]
 1. [[SysML2.NET.Serializer.Json]]
 1. [[SysML2.NET.Serializer.Dictionary]]
-1. [[SysML2.NET.Serializer.Viewer]]
+1. [[SysML2.NET.Viewer]]
 1. [[SysML2.NET.CodeGenerator]]
 
 ## Code Generation
