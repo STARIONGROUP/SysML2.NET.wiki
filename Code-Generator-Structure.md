@@ -1,4 +1,4 @@
-The various code-generators are implemented in the `HandleBarsGenerators` namespace (folder) of the `SysML2.NET.CodeGenerator` project. Each generator needs to derive from the abstract super class `HandleBarsGenerator`. The code-generators classes are used to filter which kinds of ECore types are used as input, which ``Templates` to used and which `HandleBarsHelpers` to use. The code generator is used to determine the output folder (where the generated code is created) and the name of the file.
+The various code-generators are implemented in the `HandleBarsGenerators` namespace (folder) of the `SysML2.NET.CodeGenerator` project. Each generator needs to derive from the abstract super class `HandleBarsGenerator`. The code-generators classes are used to filter which kinds of ECore types are used as input, which `Templates` to used and which `HandleBarsHelpers` to use. The code generator is used to determine the output folder (where the generated code is created) and the name of the file.
 
 # Handlebars - Block helpers
 
@@ -22,7 +22,7 @@ protected override void RegisterHelpers()
 
 # Templates
 
-The handlebars tempaltes are located in the `Templates` folder. The following applies to the templates:
+The handlebars templates are located in the `Templates` folder. The following applies to the templates:
   - The templates extension shall be `.hbs`
   - The _build action_ property of the file shall be set to **None**
   - The _Copy to Output Directory_ property of the file shall be set to **Copy Always**. 
