@@ -18,11 +18,13 @@ The following Value Type Feature can be found in the ECore model:
 The following Reference Type Feature multiplicities can be found in the ECore model:
 
   - [0..1] : POCO translates to `reference` of specified type | DTO translates to a `Guid?` (nullable)
-  - [0..2] : POCO translates to `List<reference>` of specified type | DTO translates to a `List<Guid>`
-  - [0..*] : POCO translates to `List<reference>` of specified type | DTO translates to a `List<Guid>`
   - [1..1] : POCO translates to `reference` of specified type | DTO translates to a `Guid`
-  - [1..2] : POCO translates to `reference` of specified type | DTO translates to a `Guid`
+  - [0..*] : POCO translates to `List<reference>` of specified type | DTO translates to a `List<Guid>`
   - [1..*] : POCO translates to `List<reference>` of specified type | DTO translates to a `List<Guid>`
+
+The following containment (composite aggregation) Reference Type Feature multiplicities can be found in the ECore model:
+
+  - [0..*] : POCO translates to `List<reference>` of specified type | DTO translates to a `List<Guid>`
 
 These variations are covered by the following classes:
   - AnnotatingElement
@@ -30,6 +32,7 @@ These variations are covered by the following classes:
   - Comment
   - Connector
   - Dependency
+  - Element (abstract)
   - Feature
   - Import (abstract) / NamespaceImport (concrete)
   - LiteralInteger
@@ -44,6 +47,7 @@ The following code-generators are present:
   - [EnumGenerator](https://github.com/RHEAGROUP/SysML2.NET/blob/development/SysML2.NET.CodeGenerator/Generators/HandleBarsGenerators/EnumGenerator.cs): generates enum C# files
   - [DtoGenerator](https://github.com/RHEAGROUP/SysML2.NET/blob/development/SysML2.NET.CodeGenerator/Generators/HandleBarsGenerators/DtoGenerator.cs): generates partial DTO C# class files
   - [PocoGenerator](https://github.com/RHEAGROUP/SysML2.NET/blob/development/SysML2.NET.CodeGenerator/Generators/HandleBarsGenerators/PocoGenerator.cs): generates partial POCO C# class files
+  - [DalPocoExtensionsGenerator](https://github.com/RHEAGROUP/SysML2.NET/blob/development/SysML2.NET.CodeGenerator/Generators/HandleBarsGenerators/DalPocoExtensionsGenerator.cs): Generates static POCO extions used to derefernce the object graph based on DTO's
   - [DtoDeSerializerGenerator](https://github.com/RHEAGROUP/SysML2.NET/blob/development/SysML2.NET.CodeGenerator/Generators/HandleBarsGenerators/DtoDeSerializerGenerator.cs): generates JSON deserializer C# class files
   - [DtoSerializerGenerator](https://github.com/RHEAGROUP/SysML2.NET/blob/development/SysML2.NET.CodeGenerator/Generators/HandleBarsGenerators/DtoSerializerGenerator.cs): generates JSON serializer C# class files
   - [DtoDictionaryReaderGenerator](https://github.com/RHEAGROUP/SysML2.NET/blob/development/SysML2.NET.CodeGenerator/Generators/HandleBarsGenerators/DtoDictionaryReaderGenerator.cs): generates Dictionary<string, Object> Reader C# class files 
