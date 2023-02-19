@@ -28,6 +28,10 @@ For More details please navigate to [[SysML2.NET.Serializer.Dictionary]]
 
 > NOTE the SysML2.NET.Serializer.Dictionary.Tests project contains the [Nunit](https://nunit.org/) test suite for the SysML2.NET.Serializer.Dictionary project.
 
+## SySML2.NET.DAL
+
+The DAL project provides the `IAssembler` interface that dereferences a list of DTOs into a dereferenced object graph based on POCO's
+
 ## SySML2.NET.REST
 
 A .NET implementation of the [OMG SysML v2 REST/HTTP PSM](https://github.com/Systems-Modeling/SysML-v2-API-Services)
