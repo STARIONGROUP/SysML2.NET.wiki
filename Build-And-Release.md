@@ -38,10 +38,11 @@ dotnet pack --version-suffix "rcxy" -c Debug
 In case you want to push the new nugets to https://nuget.org use the following command. You will require an API Key. This needs to be repeated for each nuget that needs to be published.
 
 ```
-dotnet push SysML2.NET.MAJOR.MINOR.PATCH-rcxy.nupkg -Source https://api.nuget.org/v3/index.json -ApiKey "your-api-key"
-dotnet push SysML2.NET.Serializer.Json.MAJOR.MINOR.PATCH-rcxy.nupkg -Source https://api.nuget.org/v3/index.json -ApiKey "your-api-key"
-dotnet push SysML2.NET.Serializer.Dictionary.MAJOR.MINOR.PATCH-rcxy.nupkg -Source https://api.nuget.org/v3/index.json -ApiKey "your-api-key"
-dotnet push SysML2.NET.REST.MAJOR.MINOR.PATCH-rcxy.nupkg -Source https://api.nuget.org/v3/index.json -ApiKey "your-api-key"
+dotnet push SysML2.NET.MAJOR.MINOR.PATCH-rcxy.nupkg -Source https://api.nuget.org/v3/index.json -k "your-api-key"
+dotnet push SysML2.NET.Serializer.Json.MAJOR.MINOR.PATCH-rcxy.nupkg -Source https://api.nuget.org/v3/index.json -k "your-api-key"
+dotnet push SysML2.NET.Serializer.Dictionary.MAJOR.MINOR.PATCH-rcxy.nupkg -Source https://api.nuget.org/v3/index.json -k "your-api-key"
+dotnet nuget push SysML2.NET.Dal.MAJOR.MINOR.PATCH-rcxy.nupkg -s https://api.nuget.org/v3/index.json -k "your-api-key"
+dotnet push SysML2.NET.REST.MAJOR.MINOR.PATCH-rcxy.nupkg -Source https://api.nuget.org/v3/index.json -k "your-api-key"
 ```
 
 ### release
@@ -77,6 +78,14 @@ docker push rheagroup/sysml2.net.viewer:x.y.z
 ```
 
 #### HTML docs
+
+The HTML docs are geneated from the SysML2.NET.CodeGenerator.Tests project. The index.html file as well as the Graphiz dot file. Use the following command from the root folder of the solution:
+
+```
+dot -Tsvg SysML2.NET.CodeGenerator.Tests/bin/Debug/net7.0/_SysML2.NET.Core.AutoGenHtmlDocs/sysml2-class-inheritance.dot > SysML2.NET.CodeGenerator.Tests/bin/Debug/net7.0/_SysML2.NET.Core.AutoGenHtmlDocs/sysml2-class-inheritance.svg
+```
+
+The docker container is build, run and pushed using the following commands
 
 ```
 docker build -f HtmlDocs/Dockerfile -t rheagroup/sysml2.net.docs:latest -t rheagroup/sysml2.net.docs:x.y.z .

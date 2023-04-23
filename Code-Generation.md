@@ -43,14 +43,14 @@ These variations are covered by the following classes:
 # Code Generators
 
 The following code-generators are present:
-  - [HtmlDocsGenerator](https://github.com/RHEAGROUP/SysML2.NET/blob/development/SysML2.NET.CodeGenerator/Generators/HandleBarsGenerators/HandleBarsGenerator.cs): generates HTML documentation
-  - [EnumGenerator](https://github.com/RHEAGROUP/SysML2.NET/blob/development/SysML2.NET.CodeGenerator/Generators/HandleBarsGenerators/EnumGenerator.cs): generates enum C# files
-  - [DtoGenerator](https://github.com/RHEAGROUP/SysML2.NET/blob/development/SysML2.NET.CodeGenerator/Generators/HandleBarsGenerators/DtoGenerator.cs): generates partial DTO C# class files
-  - [PocoGenerator](https://github.com/RHEAGROUP/SysML2.NET/blob/development/SysML2.NET.CodeGenerator/Generators/HandleBarsGenerators/PocoGenerator.cs): generates partial POCO C# class files
-  - [DalPocoExtensionsGenerator](https://github.com/RHEAGROUP/SysML2.NET/blob/development/SysML2.NET.CodeGenerator/Generators/HandleBarsGenerators/DalPocoExtensionsGenerator.cs): Generates static POCO extions used to derefernce the object graph based on DTO's
-  - [DtoDeSerializerGenerator](https://github.com/RHEAGROUP/SysML2.NET/blob/development/SysML2.NET.CodeGenerator/Generators/HandleBarsGenerators/DtoDeSerializerGenerator.cs): generates JSON deserializer C# class files
-  - [DtoSerializerGenerator](https://github.com/RHEAGROUP/SysML2.NET/blob/development/SysML2.NET.CodeGenerator/Generators/HandleBarsGenerators/DtoSerializerGenerator.cs): generates JSON serializer C# class files
-  - [DtoDictionaryReaderGenerator](https://github.com/RHEAGROUP/SysML2.NET/blob/development/SysML2.NET.CodeGenerator/Generators/HandleBarsGenerators/DtoDictionaryReaderGenerator.cs): generates Dictionary<string, Object> Reader C# class files 
-  - [DtoDictionaryWriterGenerator](https://github.com/RHEAGROUP/SysML2.NET/blob/development/SysML2.NET.CodeGenerator/Generators/HandleBarsGenerators/DtoDictionaryWriterGenerator.cs): generates Dictionary<string, Object> Writer C# class files
+  - [HtmlDocsGenerator](https://github.com/RHEAGROUP/SysML2.NET/blob/development/SysML2.NET.CodeGenerator/Generators/EcoreHandleBarsGenerators/HtmlDocsGenerator.cs): generates HTML documentation
+  - [CoreEnumGenerator](https://github.com/RHEAGROUP/SysML2.NET/blob/development/SysML2.NET.CodeGenerator/Generators/EcoreHandleBarsGenerators/CoreEnumGenerator.cs): generates enum C# files
+  - [CoreDtoGenerator](https://github.com/RHEAGROUP/SysML2.NET/blob/development/SysML2.NET.CodeGenerator/Generators/EcoreHandleBarsGenerators/CoreDtoGenerator.cs): generates partial DTO C# class files
+  - [CorePocoGenerator](https://github.com/RHEAGROUP/SysML2.NET/blob/development/SysML2.NET.CodeGenerator/Generators/EcoreHandleBarsGenerators/CorePocoGenerator.cs): generates partial POCO C# class files
+  - [CoreDalPocoExtensionsGenerator](https://github.com/RHEAGROUP/SysML2.NET/blob/development/SysML2.NET.CodeGenerator/Generators/EcoreHandleBarsGenerators/CoreDalPocoExtensionsGenerator.cs): Generates static POCO extions used to derefernce the object graph based on DTO's
+  - [CoreJsonDtoDeSerializerGenerator](https://github.com/RHEAGROUP/SysML2.NET/blob/development/SysML2.NET.CodeGenerator/Generators/HandleBarsGenerators/CoreJsonDtoDeSerializerGenerator.cs): generates JSON deserializer C# class files
+  - [CoreJsonDtoSerializerGenerator](https://github.com/RHEAGROUP/SysML2.NET/blob/development/SysML2.NET.CodeGenerator/Generators/HandleBarsGenerators/CoreJsonDtoSerializerGenerator.cs): generates JSON serializer C# class files
+  - [CoreDtoDictionaryReaderGenerator](https://github.com/RHEAGROUP/SysML2.NET/blob/development/SysML2.NET.CodeGenerator/Generators/HandleBarsGenerators/CoreDtoDictionaryReaderGenerator.cs): generates Dictionary<string, Object> Reader C# class files 
+  - [CoreDtoDictionaryWriterGenerator](https://github.com/RHEAGROUP/SysML2.NET/blob/development/SysML2.NET.CodeGenerator/Generators/HandleBarsGenerators/CoreDtoDictionaryWriterGenerator.cs): generates Dictionary<string, Object> Writer C# class files
 
   > NOTE: the structure of a code-generator is described [[here|Code-Generator-Structure]].
