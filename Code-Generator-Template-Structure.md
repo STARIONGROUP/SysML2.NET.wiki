@@ -15,9 +15,9 @@ The following provides a typical structure for a generated C# soure file:
 
 ```
 // -------------------------------------------------------------------------------------------------
-// <copyright file="{{this.Name}}.cs" company="RHEA System S.A.">
+// <copyright file="{{this.Name}}.cs" company="Starion Group S.A.">
 //
-//   Copyright 2022-2023 RHEA System S.A.
+//   Copyright 2022-2024 Starion Group S.A.
 //
 //   Licensed under the Apache License, Version 2.0 (the "License");
 //   you may not use this file except in compliance with the License.

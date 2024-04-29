@@ -2,7 +2,7 @@
 
 The SysML2.NET project is developed using Visual Studio 2022.
 
-The following tools are used by the RHEA development team:
+The following tools are used by the Starion Group development team:
 
   - [Visual Studio 2022](https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=Community&channel=Release&version=VS2022) Professional (Community Edtion will work as well)
   - [Jetbrains Resharper Ultimate](https://www.jetbrains.com/dotnet/) 2022.1 or later

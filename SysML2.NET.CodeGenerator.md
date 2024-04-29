@@ -1,4 +1,4 @@
-The `SysML2.NET.CodeGenerator` project contains convention-based [HandleBars.NET](https://github.com/Handlebars-Net/Handlebars.Net) code generators that use the [SysML2 Ecore meta-model](https://github.com/Systems-Modeling/SysML-v2-Pilot-Implementation/blob/master/org.omg.sysml/model/SysML.ecore) as input for code-generation. The RHEA [ecorenetto](https://ecorenetto.org/) library is used to parse the [SysML.ecore](https://github.com/Systems-Modeling/SysML-v2-Pilot-Implementation/blob/master/org.omg.sysml/model/SysML.ecore) model.
+The `SysML2.NET.CodeGenerator` project contains convention-based [HandleBars.NET](https://github.com/Handlebars-Net/Handlebars.Net) code generators that use the [SysML2 Ecore meta-model](https://github.com/Systems-Modeling/SysML-v2-Pilot-Implementation/blob/master/org.omg.sysml/model/SysML.ecore) as input for code-generation. The Starion Group [ecorenetto](https://ecorenetto.org/) library is used to parse the [SysML.ecore](https://github.com/Systems-Modeling/SysML-v2-Pilot-Implementation/blob/master/org.omg.sysml/model/SysML.ecore) model.
 
 > NOTE: The code-generators are executed by running the associated test fixtures of the `SysML2.NET.CodeGenerator.Tests` project.
 
@@ -24,7 +24,7 @@ The `HandleBarHelpers` namespace (folder) contains the custom [Block Helpers](ht
 
 ### Inspector
 
-The [ModelInspector](https://github.com/RHEAGROUP/SysML2.NET/blob/development/SysML2.NET.CodeGenerator/Inspector/ModelInspector.cs) class is used to perform a variability  analysis of the SysML.Ecore model to investigate and report on all the variations in data-types, multiplicity, inheritance etc. that are presented in the datamodel
+The [ModelInspector](https://github.com/STARIONGROUP/SysML2.NET/blob/development/SysML2.NET.CodeGenerator/Inspector/ModelInspector.cs) class is used to perform a variability  analysis of the SysML.Ecore model to investigate and report on all the variations in data-types, multiplicity, inheritance etc. that are presented in the datamodel
 
 ### Templates
 
