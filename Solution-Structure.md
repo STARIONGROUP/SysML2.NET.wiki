@@ -50,7 +50,7 @@ For More details please navigate to [[SysML2.NET.Viewer]]
 
 ## SysML2.NET.CodeGenerator
 
-Provides convention-based HandleBars.NET code generators that use the [SysML2 Ecore meta-model](https://github.com/Systems-Modeling/SysML-v2-Pilot-Implementation/blob/master/org.omg.sysml/model/SysML.ecore) as input for code-generation. The RHEA [ecorenetto](https://ecorenetto.org/) library is used to parse the [SysML.ecore](https://github.com/Systems-Modeling/SysML-v2-Pilot-Implementation/blob/master/org.omg.sysml/model/SysML.ecore) model
+Provides convention-based HandleBars.NET code generators that use the [SysML2 Ecore meta-model](https://github.com/Systems-Modeling/SysML-v2-Pilot-Implementation/blob/master/org.omg.sysml/model/SysML.ecore) as input for code-generation. The Starion Group [ecorenetto](https://ecorenetto.org/) library is used to parse the [SysML.ecore](https://github.com/Systems-Modeling/SysML-v2-Pilot-Implementation/blob/master/org.omg.sysml/model/SysML.ecore) model
 
 > NOTE the SysML2.NET.CodeGenerator.Tests project contains unit tests for the SysML2.NET.CodeGenerator project. The unit tests are also used as entry point to generate the code.
 

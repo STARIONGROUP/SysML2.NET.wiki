@@ -35,16 +35,6 @@ dotnet clean -c Debug
 dotnet pack --version-suffix "rcxy" -c Debug
 ```
 
-In case you want to push the new nugets to https://nuget.org use the following command. You will require an API Key. This needs to be repeated for each nuget that needs to be published.
-
-```
-dotnet push SysML2.NET.MAJOR.MINOR.PATCH-rcxy.nupkg -Source https://api.nuget.org/v3/index.json -k "your-api-key"
-dotnet push SysML2.NET.Serializer.Json.MAJOR.MINOR.PATCH-rcxy.nupkg -Source https://api.nuget.org/v3/index.json -k "your-api-key"
-dotnet push SysML2.NET.Serializer.Dictionary.MAJOR.MINOR.PATCH-rcxy.nupkg -Source https://api.nuget.org/v3/index.json -k "your-api-key"
-dotnet nuget push SysML2.NET.Dal.MAJOR.MINOR.PATCH-rcxy.nupkg -s https://api.nuget.org/v3/index.json -k "your-api-key"
-dotnet push SysML2.NET.REST.MAJOR.MINOR.PATCH-rcxy.nupkg -Source https://api.nuget.org/v3/index.json -k "your-api-key"
-```
-
 ### release
 
 #### SDK
@@ -60,12 +50,12 @@ release.bat "your-api-key"
 #### Web Application
 
 ```
-DOCKER_BUILDKIT=1 docker build -f SysML2.NET.Viewer/Dockerfile -t rheagroup/sysml2.net.viewer:latest -t rheagroup/sysml2.net.viewer:x.y.z .
+DOCKER_BUILDKIT=1 docker build -f SysML2.NET.Viewer/Dockerfile -t stariongroup/sysml2.net.viewer:latest -t stariongroup/sysml2.net.viewer:x.y.z .
 
-docker run -p 8080:80 --name sysml2-viewer rheagroup/sysml2.net.viewer:latest
+docker run -p 8080:80 --name sysml2-viewer stariongroup/sysml2.net.viewer:latest
 
-docker push rheagroup/sysml2.net.viewer:latest
-docker push rheagroup/sysml2.net.viewer:x.y.z
+docker push stariongroup/sysml2.net.viewer:latest
+docker push stariongroup/sysml2.net.viewer:x.y.z
 ```
 
 #### HTML docs
@@ -79,9 +69,9 @@ dot -Tsvg SysML2.NET.CodeGenerator.Tests/bin/Debug/net8.0/_SysML2.NET.Core.AutoG
 The docker container is build, run and pushed using the following commands
 
 ```
-docker build -f HtmlDocs/Dockerfile -t rheagroup/sysml2.net.docs:latest -t rheagroup/sysml2.net.docs:x.y.z .
-docker run -p 8080:80 --name sysml2.net.docs rheagroup/sysml2.net.docs:latest
+docker build -f HtmlDocs/Dockerfile -t stariongroup/sysml2.net.docs:latest -t stariongroup/sysml2.net.docs:x.y.z .
+docker run -p 8080:80 --name sysml2.net.docs stariongroup/sysml2.net.docs:latest
 
-docker push rheagroup/sysml2.net.docs:latest
-docker push rheagroup/sysml2.net.docs:x.y.z
+docker push stariongroup/sysml2.net.docs:latest
+docker push stariongroup/sysml2.net.docs:x.y.z
 ```
