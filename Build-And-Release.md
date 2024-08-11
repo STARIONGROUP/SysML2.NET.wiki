@@ -51,19 +51,10 @@ dotnet push SysML2.NET.REST.MAJOR.MINOR.PATCH-rcxy.nupkg -Source https://api.nug
 
 First `clean` the solution and then `pack`. The pack command will build and create the nugets. The `--include-source` parameter is used to add the symbols and the source code to a specific **symbols** nuget. The **symbols** nuget will automatically be pushed to https://nuget.smbsrc.net.
 
-```
-dotnet clean -c Release SysML2.NET.sln
-dotnet pack --include-source -c Release SysML2.NET.sln -o .
-```
-
-In case you want to push the new nugets to https://nuget.org use the following command. You will require an API Key. This needs to be repeated for each nuget that needs to be published.
+this is automated using the `release.bat` script. This will clean, build, package and upload the nugets to nuget.org . You will require a nuget API Key.
 
 ```
-dotnet nuget push SysML2.NET.MAJOR.MINOR.PATCH.nupkg -s https://api.nuget.org/v3/index.json -k "your-api-key"
-dotnet nuget push SysML2.NET.Serializer.Json.MAJOR.MINOR.PATCH.nupkg -s https://api.nuget.org/v3/index.json -k "your-api-key"
-dotnet nuget push SysML2.NET.Serializer.Dictionary.MAJOR.MINOR.PATCH.nupkg -s https://api.nuget.org/v3/index.json -k "your-api-key"
-dotnet nuget push SysML2.NET.Dal.MAJOR.MINOR.PATCH.nupkg -s https://api.nuget.org/v3/index.json -k "your-api-key"
-dotnet nuget push SysML2.NET.REST.MAJOR.MINOR.PATCH.nupkg -s https://api.nuget.org/v3/index.json -k "your-api-key"
+release.bat "your-api-key"
 ```
 
 #### Web Application
@@ -82,7 +73,7 @@ docker push rheagroup/sysml2.net.viewer:x.y.z
 The HTML docs are geneated from the SysML2.NET.CodeGenerator.Tests project. The index.html file as well as the Graphiz dot file. Use the following command from the root folder of the solution:
 
 ```
-dot -Tsvg SysML2.NET.CodeGenerator.Tests/bin/Debug/net7.0/_SysML2.NET.Core.AutoGenHtmlDocs/sysml2-class-inheritance.dot > SysML2.NET.CodeGenerator.Tests/bin/Debug/net7.0/_SysML2.NET.Core.AutoGenHtmlDocs/sysml2-class-inheritance.svg
+dot -Tsvg SysML2.NET.CodeGenerator.Tests/bin/Debug/net8.0/_SysML2.NET.Core.AutoGenHtmlDocs/sysml2-class-inheritance.dot > SysML2.NET.CodeGenerator.Tests/bin/Debug/net8.0/_SysML2.NET.Core.AutoGenHtmlDocs/sysml2-class-inheritance.svg
 ```
 
 The docker container is build, run and pushed using the following commands
