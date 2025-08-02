@@ -49,13 +49,15 @@ release.bat "your-api-key"
 
 #### Web Application
 
+The `viewer` web application can be containerized using 2 scripts (to be run from linux environment like the git bash or WSL). Both require the version "x.y.z" as the 1-and-only-1 commandline argument
+
+  - `docker-build-local.sh`: creates a docker image to be used locally with the `latest` and `x.y.z` tag
+  - `docker-build-attested.sh`: creates a docker image using `docker buildx` that includes attestion and sbom and immediately pushes the `latest` and `x.y.z.` tags to Docker Hub.
+
+To release the web application and automaticaly push it to Docker Hub use the following command from a linux/WSL command line, where x.y.z should correspond to the version specified in the .csproj file.
+
 ```
-DOCKER_BUILDKIT=1 docker build -f SysML2.NET.Viewer/Dockerfile -t stariongroup/sysml2.net.viewer:latest -t stariongroup/sysml2.net.viewer:x.y.z .
-
-docker run -p 8080:80 --name sysml2-viewer stariongroup/sysml2.net.viewer:latest
-
-docker push stariongroup/sysml2.net.viewer:latest
-docker push stariongroup/sysml2.net.viewer:x.y.z
+./docker-build-attested x.y.z
 ```
 
 #### HTML docs
