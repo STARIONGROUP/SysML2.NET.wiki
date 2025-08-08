@@ -2,6 +2,7 @@
 1. [[Home]]
 1. [[Documentation]] Overview
 1. [[Roadmap]]
+1. [[SBOM]]
 
 ## Soultion Structure
 1. [[Solution Structure|Solution-Structure]]

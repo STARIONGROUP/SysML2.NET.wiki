@@ -62,18 +62,19 @@ To release the web application and automaticaly push it to Docker Hub use the fo
 
 #### HTML docs
 
-The HTML docs are geneated from the SysML2.NET.CodeGenerator.Tests project. The index.html file as well as the Graphiz dot file. Use the following command from the root folder of the solution:
+The `HTML Docs` can be containerized using 2 scripts (to be run from linux environment like the git bash or WSL). Both require the version "x.y.z" as the 1-and-only-1 commandline argument
+
+  - `docker-build-docs-local.sh`: creates a docker image to be used locally with the `latest` and `x.y.z` tag
+  - `docker-build-docs-attested.sh`: creates a docker image using `docker buildx` that includes attestion and sbom and immediately pushes the `latest` and `x.y.z.` tags to Docker Hub.
+
+To release the `HTML Docs` and automaticaly push it to Docker Hub use the following command from a linux/WSL command line:
 
 ```
-dot -Tsvg SysML2.NET.CodeGenerator.Tests/bin/Debug/net9.0/_SysML2.NET.Core.AutoGenHtmlDocs/sysml2-class-inheritance.dot > SysML2.NET.CodeGenerator.Tests/bin/Debug/net9.0/_SysML2.NET.Core.AutoGenHtmlDocs/sysml2-class-inheritance.svg
+./docker-build-docs-attested x.y.z
 ```
 
-The docker container is build, run and pushed using the following commands
+The local image can be run using:
 
 ```
-docker build -f HtmlDocs/Dockerfile -t stariongroup/sysml2.net.docs:latest -t stariongroup/sysml2.net.docs:x.y.z .
 docker run -p 8080:80 --name sysml2.net.docs stariongroup/sysml2.net.docs:latest
-
-docker push stariongroup/sysml2.net.docs:latest
-docker push stariongroup/sysml2.net.docs:x.y.z
 ```
