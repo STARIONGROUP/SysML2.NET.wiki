@@ -1,8 +1,4 @@
 ## Class and Interface Generation
-### POCO
-All classes (abstract and concrete) produce a C# class (abstract or concrete, depending on the model) and a C# interface.  
-
-### DTO 
 All classes produce a C# interface, only concrete classes produce a C# class.
 
 ### Inheritance
