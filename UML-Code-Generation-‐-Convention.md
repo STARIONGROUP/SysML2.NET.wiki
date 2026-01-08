@@ -30,11 +30,11 @@ Translates to a `Guid`
 #### For Reference Property
 ##### POCO
 - [0..1]: Not a nullable since a reference type is nullable by definition
-- [1..*]/[n..*]: Translates to List{T}
+- [1..\*]/[n..\*]: Translates to List{T}
 
 ##### DTO
 - [0..1]: Translates to `Guid?`
-- [1..*]/[n..*]: Translates to List{Guid}
+- [1..\*]/[n..\*]: Translates to List{Guid}
 
 ## Property Name Convention
 For all non-derived properties, property name starts with an uppercase.  
@@ -78,7 +78,7 @@ A refence is represented through a JSON object which that contains one property 
 
 ### Multiplicity
 - [0..1]: Always serialized, null in case of null, the value otherwise
-- [1..*]/[n..*]: Serialized through a JSON array
+- [1..\*]/[n..\*]: Serialized through a JSON array
 
 ### Derived property
 The serialization of derived is currently not supported but have to be implemented
