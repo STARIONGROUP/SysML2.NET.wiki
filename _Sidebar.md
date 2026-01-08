@@ -14,8 +14,10 @@
 
 ## Code Generation
 1. [[Code Generation|Code-Generation]]
+1. [[UML Code Generation Convention|UML-Code-Generation-‐-Convention]]
 1. [[Code Generator Structure|Code-Generator-Structure]]
 1. [[Template Structure|Code-Generator-Template-Structure]]
+
 
 ## Developer Environment
 1. [[Developers Experience|Developers-Experience]]
