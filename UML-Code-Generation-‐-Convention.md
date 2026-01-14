@@ -41,7 +41,7 @@ For all non-derived properties, property name starts with an uppercase.
 For all derived properties, property name starts with a lowercase.
 
 ### Redefined Properties
-For now, when a property is redefined (inside the same context), it is defined as explicit interface implementation since we figured out that some redefinition properties have the same name as the redefined one (example: EnumerationDefinition class have to implement the IsVariation property that redefines the IsVariation defined at the Definition level).
+When a property has been redefined on the current context, this property has to be discarded by the class since it does not have any meaning due to the redefinition of it. To discard it, we declares it with an explicit interface definition. .
 
 ### Property Accessibility
 #### POCO
@@ -58,7 +58,7 @@ For now, when a property is redefined (inside the same context), it is defined a
 #### Subset 
 Not implemented for now
 #### Redefine
-Getter and setter of redefined properties throws InvalidOperationException currently but is have to be changed
+Getter and setter of redefined properties throws InvalidOperationException.
 
 ## JSON Serialization
 - Property name follows the CamelCase format 
@@ -84,4 +84,4 @@ A refence is represented through a JSON object which that contains one property 
 The serialization of derived is currently not supported but have to be implemented
 
 ### Redefined property
-Redefined property should be serialized. The only question is which value have to be serialized in case of redefined property that have a redefinition with a same name (cfr. example with EnumerationDefinition).
+Redefined property are discarded from the serialization.
