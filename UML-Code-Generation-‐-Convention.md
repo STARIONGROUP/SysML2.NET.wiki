@@ -41,7 +41,7 @@ For all non-derived properties, property name starts with an uppercase.
 For all derived properties, property name starts with a lowercase.
 
 ### Redefined Properties
-When a property has been redefined on the current context, this property has to be discarded by the class since it does not have any meaning due to the redefinition of it. To discard it, we declares it with an explicit interface definition. .
+When a property has been redefined on the current context, this property has to be discarded by the class since it does not have any meaning due to the redefinition of it. To discard it, we declares it with an explicit interface definition. 
 
 ### Property Accessibility
 #### POCO
@@ -58,7 +58,7 @@ When a property has been redefined on the current context, this property has to 
 #### Subset 
 Not implemented for now
 #### Redefine
-Getter and setter of redefined properties throws InvalidOperationException.
+To make sure that no exception or incorrect values are thrown in case of interface usage (like a collection of super interface), it is important to be able to not throw exception or irrelevant values. To make it possible, getter and setter have to return/set values of the property that redefines it.
 
 ## JSON Serialization
 - Property name follows the CamelCase format 
