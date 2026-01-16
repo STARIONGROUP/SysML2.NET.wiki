@@ -63,7 +63,8 @@ To make sure that no exception or incorrect values are thrown in case of interfa
 `
 Following section explains implementation principle. Each case are explain in terms of multiplicity, where the first multiplicity is the one of the redefined property and the second one is for the redefinition
 `
-###### Getter
+
+##### Getter
 - [n..\*] -> [n..\*] : Returns a newly initialized collection to allow safe cast and to not allow direct modification of the redefinition collection via a redefined property
 - [n..\*] -> [1..1] : Returns a newly initialized collection that contains only one element, the value of the redefinition
 - [n..\*] -> [0..1] : Returns a newly initialized collection that contains only zero element if the value of the redefinition is null, one otherwise
