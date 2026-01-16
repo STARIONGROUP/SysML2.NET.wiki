@@ -165,22 +165,16 @@ When a property has been redefined on the current context, this property has to 
 - ReadOnly: translates to `{ get; }`
 - Derived or DerivedUnion: translates to `{ get; }` on interface definition, `{ get; internal set; }` on class implementation  
 
-### Redefine and Subset implementation
+### Redefined and Subset implementation
 
-#### Subset 
-
-Not implemented for now
-
-> More information coming soon
-
-#### Redefine
+#### Redefined
 
 Properties that have been redefined expose both a getter and a setter. The getter returns the value of the property that is redefining the current redefined property. The setter shall perform type checking to make sure it is inline with the redefining property.
 
-
-> The Following sections explain the implementation principle. Each case is explained in terms of multiplicity, where the first multiplicity is the one of the redefined property and the second one is for the redefinition
+> The Following sections explain the implementation principle of properties that have been redefined. Each case is explained in terms of multiplicity, where the first multiplicity is the one of the redefined property and the second one is for the redefinition. In UML redefinition supports narrowing the Type and Multiplicity, meaning when property A and B exist, and B is the redefinition of A, B can be a narrower type or multiplicity.
 
 ##### Getter
+
 - [n..\*] -> [n..\*] : Returns a newly initialized collection to allow safe cast and to not allow direct modification of the redefinition collection via a redefined property
 - [n..\*] -> [1..1] : Returns a newly initialized collection that contains only one element, the value of the redefinition
 - [n..\*] -> [0..1] : Returns a newly initialized collection that contains only zero element if the value of the redefinition is null, one otherwise
@@ -192,6 +186,12 @@ If the redefinition is a derived property, the setter does not do anything
 - [n..\*] -> [n..\*] : Assigns the collection to the redefinition. For POCO, gets only elements of the correct type
 - [n..\*] -> [0/1..1] : Assigns the value based on the first value of the collection. For POCO, based on the first value of the collection that matches the target type
 - [0/1..1] -> [0/1..1] : Assigns the value if type matches the target one.
+
+#### Subset 
+
+Not implemented for now
+
+> More information coming soon
 
 ## JSON Serialization
 
