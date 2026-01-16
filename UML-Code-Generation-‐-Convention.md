@@ -81,7 +81,7 @@ A refence is represented through a JSON object which that contains one property 
 - [1..\*]/[n..\*]: Serialized through a JSON array
 
 ### Derived property
-The serialization of derived is currently not supported but have to be implemented
+The serialization of derived property is possible. Deserialization action can also assign derived properties into DTOs if present inside the JSON payload.
 
 ### Redefined property
 Redefined property are discarded from the serialization.
