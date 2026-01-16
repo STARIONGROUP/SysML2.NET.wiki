@@ -60,6 +60,21 @@ Not implemented for now
 #### Redefine
 To make sure that no exception or incorrect values are thrown in case of interface usage (like a collection of super interface), it is important to be able to not throw exception or irrelevant values. To make it possible, getter and setter have to return/set values of the property that redefines it.
 
+`
+Following section explains implementation principle. Each case are explain in terms of multiplicity, where the first multiplicity is the one of the redefined property and the second one is for the redefinition
+`
+###### Getter
+- [n..\*] -> [n..\*] : Returns a newly initialized collection to allow safe cast and to not allow direct modification of the redefinition collection via a redefined property
+- [n..\*] -> [1..1] : Returns a newly initialized collection that contains only one element, the value of the redefinition
+- [n..\*] -> [0..1] : Returns a newly initialized collection that contains only zero element if the value of the redefinition is null, one otherwise
+- [1..1] -> [1..1]/[0..1] -> [0..1] : Returns the value for the redefinition one
+- [1..1] -> [0..1] : Returns the value of the redefinition if not null, the default value otherwise 
+
+##### Setter 
+If the redefinition is a derived property, the setter does not do anything
+- [n..\*] -> [n..\*] : Assigns the collection to the redefinition. For POCO, gets only elements of the correct type
+- [n..\*] -> [0/1..1] : Assigns the value based on the first value of the collection. For POCO, based on the first value of the collection that matches the target type
+- [0/1..1] -> [0/1..1] : Assigns the value if type matches the target one.
 ## JSON Serialization
 - Property name follows the CamelCase format 
 - @type (string) property required (value is the name of the serialized)
