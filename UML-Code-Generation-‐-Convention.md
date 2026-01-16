@@ -1,12 +1,25 @@
-## Class and Interface Generation
-All classes produce a C# interface, only concrete classes produce a C# class.
+# Code Generation
 
-### Inheritance
-Since the UML classes can have multiple Generalization, the C# inheritance is done only via interfaces.
+The SysML2.NET libraries are generated from the [MOF XMI for the SysML v2 Abstract Syntax](https://www.omg.org/spec/SysML/20250201/SysML.xmi). We make use of convention and template based code generation to convert the information that is stored in this UML model to various C# classes such as DTO's, POCO's, JSON serializers and much more. The Starion Group [uml4net](https://github.com/STARIONGROUP/uml4net) library is used to read the UML model. Handlebars templates are used to generate code using the Handlebars.Net library.
+
+The code-generators are executed from the Unit test project called SysML2.NET.CodeGenerator.Tests. The generated code is verified (compared) against so-called expected classes. These are hand-coded and are used to implement a pattern that needs to be generated. An analysis of the SysML2 UML model has been performed to check that all the variations in data-types, multiplicity, inheritance etc. is covered. A number of classes have been selected for which expected classes need to be in place such that the generated code is properly covered.
+
+he following lists provides an overview of the various kinds of features which classes cover these features, hence which class needs to be included in the expected classes:
+
+> MORE INFORMATION COMING SOON
+
+## Class and Interface Generation
+
+The [MOF XMI for the SysML v2 Abstract Syntax](https://www.omg.org/spec/SysML/20250201/SysML.xmi) UML model contains Classes organized in Packages. The UML model makes use of multiple inheritance of UML classes which is not supported by C#. The following structure is used to implement the [MOF XMI for the SysML v2 Abstract Syntax](https://www.omg.org/spec/SysML/20250201/SysML.xmi) in C#:
+
+  - All UML classes are generated as a C# Interface, where each  C# Interface contains the defined properties on the UML class as well as the Generalization of the UML class as __super__ interfaces
+  - Only concrete UML classes are generated as a C# class implementing the corresponding C# Interface. Each property defined on the C# interface, inlcuding the properties on the general C# interfaces, will find their way into the C# class. See below for property mappings for more details.
 
 ## Property Type Convention
+
 ### Data Type Mapping
-The following Data Type can be found into the UML model:
+
+The following Data Types can be found into the UML model:
 
 - Boolean: translates to C# bool
 - UnlimitedNatural: translates to C# string
@@ -16,7 +29,9 @@ The following Data Type can be found into the UML model:
 - Enumeration: translate to correspondant C# enum
 
 ### Reference Property Mapping
+
 #### POCO
+
 Translates to a `reference` to the Interface definition of the specified type
 
 #### DTO
