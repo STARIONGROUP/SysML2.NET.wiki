@@ -11,7 +11,7 @@
 1. [[SysML2.NET.Serializer.Dictionary]]
 1. [[SysML2.NET.Viewer]]
 1. [[SysML2.NET.CodeGenerator]]
-1. [[CLAUDE Command|CLAUDE-Command]]
+1. [[CLAUDE Command|CLAUDE-Commands]]
 ## Code Generation
 1. [[Code Generation|Code-Generation]]
 1. [[UML Code Generation Convention|UML-Code-Generation-‐-Convention]]
