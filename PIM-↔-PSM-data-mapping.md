@@ -12,7 +12,7 @@ Clause 8.1.2 Table 9 relates them. Neither is a redundant copy of the other.*
 | | PIM | PSM |
 |---|---|---|
 | Location | `SysML2.NET/PIM/` | `SysML2.NET/PSM/` |
-| Source of truth | OMG `ptc/25-02-29`, `Systems-Modeling-API.xmi` + Clause 7 prose | `Resources/ptc-25-02-30.json` (OpenAPI) |
+| Source of truth | `Systems-Modeling-API.xmi` + Clause 7 prose | `Resources/ptc-25-02-30.json` (OpenAPI) |
 | Authored how | hand-written | generated into `PSM/AutoGenDto/` |
 | Shape | `Guid` references, `[Property]` decorators | `@id` / `@type`, nullable members, request/response families |
 
